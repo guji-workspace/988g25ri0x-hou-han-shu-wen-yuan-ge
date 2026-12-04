@@ -1,0 +1,11 @@
+# 後漢書文淵閣本版式档案（只写事实；来源：经验/实验记录/2026-12-04-开书体检单.md）
+layout_profile:
+  script: 写本
+  grid: free
+  slots_per_col: null           # 名义 21（殆知阁 geom cap=21、ncol=8，每叶 16 列）
+  jiazhu:
+    rows: independent           # 双行小注
+    uneven_count: true
+  page_kinds: [body, roster]    # 校官职名页、卷题短列页；没有表页
+  reference: 殆知阁 0252、0253（後漢書 3141 条记录，不含補後漢書年表、兩漢刊誤補遺），约 72 万字，缺字图占位 61 处转〓；整理本 50,163 列
+  src_w: 1600
