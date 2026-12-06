@@ -12,7 +12,7 @@ source:
   note: "cv 仓一次性 workflow 下载，sha1 核过；一页拆四个半叶；约 9–13% 页版框检小，用中位框替换（tools/fix_diag.py）"
 reference: {source: "殆知阁 daizhige", file: corpus/hhs_wyg_daizhige.txt, line_is_column: true, reference_trust: null, accuracy: "未测（没跑识别）", decided_by: WYG, on: 2026-12-04}
 pins: {cv: "0.10.34", groups: "wenyuange@8", corpus: 2, base: b38, code: null}
-main_packs: {"01": "cv0.10.34-c2-g-e3b0c4-cv01034-wy8-b38-roster（12-06 标 main，待审 203/20935）"}
+main_packs: {"01": "cv0.10.34-c2-g-e3b0c4-cv01034-wy8-b38-roster", "02": "…-seg2", "10": "…-seg2", "25": "…-seg2"}   # 12-06 标 main，未上站未落字
 glyph_borrow: [glyphlib-wyg-v1]
 approvals: {开书: "Sheldon 2026-12-04 项目线程：全部开书，只做到体检（含建仓、db init、页表登记、db push 本书）", cos_上传: "未授权，没做"}
 steps:
