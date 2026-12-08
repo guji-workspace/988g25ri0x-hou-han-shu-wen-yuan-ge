@@ -4,21 +4,21 @@ work_id: d59f28715gqo
 title: 後漢書（欽定四庫全書文淵閣本）
 ws_repo: guji-workspace/988g25ri0x-hou-han-shu-wen-yuan-ge
 project: WYG 文渊阁
-goal: 体检（1a–1e）；用户 2026-12-04 定：二十四史除汉书外全开书，只做到体检
+goal: 按 12-07 新书自动推进契约推到 v0.1；G1 体检已过（Sheldon 12-07 20:14Z 点「放行」），第二步 2a–2e 自动接力；首发上站（G2）前再问
 vols: {total: 32, registered: "01,02,10,25", pages: 784}
 source:
   root: commons
   files: ["Commons 文淵閣四庫全書 0252、0253冊.djvu"]
   note: "cv 仓一次性 workflow 下载，sha1 核过；一页拆四个半叶；约 9–13% 页版框检小，用中位框替换（tools/fix_diag.py）"
 reference: {source: "殆知阁 daizhige", file: corpus/hhs_wyg_daizhige.txt, line_is_column: true, reference_trust: null, accuracy: "未测（没跑识别）", decided_by: WYG, on: 2026-12-04}
-pins: {cv: "0.10.34", groups: "wenyuange@8", corpus: 2, base: b38, code: null}
-main_packs: {"01": "cv0.10.34-c2-g-e3b0c4-cv01034-wy8-b38-roster", "02": "…-seg2", "10": "…-seg2", "25": "…-seg2"}   # 12-06 标 main，未上站未落字
+pins: {cv: "0.10.35", groups: "wenyuange@8", corpus: 2, base: b38, code: null}
+main_packs: {"01": "cv0.10.35-c2-g-e3b0c4-cv01035-wy8-b38-circle", "02": "同", "10": "同", "25": "同"}   # 12-06 标 main，未上站未落字
 glyph_borrow: [glyphlib-wyg-v1]
-approvals: {开书: "Sheldon 2026-12-04 项目线程：全部开书，只做到体检（含建仓、db init、页表登记、db push 本书）", cos_上传: "未授权，没做"}
+approvals: {开书: "Sheldon 2026-12-04 全部开书（建仓、db init、页表登记、db push 本书）", G1: "Sheldon 2026-12-07 20:14Z 点放行第二步 2a–2e（含一揽子授权）", 自动接力: "G1 后第二步全自动：正式整册跑→推包→标 main→首批快审页，不再逐项问；标 main 为默认；仍问：算法/阈值新决定、形近字族定名页、删数据/--force/1.0、>30 美元、分类器拦下；首发上站 G2 另问", 提交方式: "书仓文档直接推 main 不开 PR（Sheldon 12-08）", cos_上传: "属一揽子授权（压缩 1600 宽 1-bit WebP），首发时一并做"}
 steps:
   1a: {book_index: {status: done, note: "Book/Work 已齐，Book 仍挂多个原图资源，是否清理等 A11/用户定"}}
   1b: {ws_repo: {status: done, on: 2026-12-04}, db_init: {status: done}, code_k1: {status: skipped, note: "先用组层，试跑后要改卷题锚再出"}, jobs_registry: {status: pending, note: "WS_REPOS 登记或每张单带 --ws-repo"}}
   1c: {commons_sha1: {status: done}, vol_split: {status: done, note: "先行册 01,02,10,25；整书册划分草案在 ai-team 全书整理/二十四史/文渊阁元数据/data/vols_plan_draft_*.json"}, source_register: {status: done, note: "先行册，页表 r001＋页面范围旁车"}, cos_tier: {status: pending, note: "1600 宽试压出图过闸（册 02 均 91KB），未上传，对外发布要另问"}}
   1d: {reference: {status: done}, corpus_pins: {status: done, note: "772/784 页钉位（98.5%）"}}
-  1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "先行册、cv 钉仍待用户确认"}}
+  1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "G1 已过；先行册 01/02/10/25、cv 0.10.35 已定"}}
   1f: {borrow_run: {status: pending}, glyph_review: {status: pending}, book_text_entry: {status: pending}}

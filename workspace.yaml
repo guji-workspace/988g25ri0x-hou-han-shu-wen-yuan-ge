@@ -7,7 +7,7 @@ id: 988g25ri0x
 #     - {from: <借库书 id>, scope: human+auto}
 
 # 字形库：文渊阁整套共用一个 group（用户 11-26 定）。借文渊阁组库 glyphlib-wyg-v1（借法同汉书：不写 pin、不写 scope）。
-# auto_backfill 开书体检阶段先关，首轮人审收口后再按汉书口径打开（用户 11-27 定的"放行格直接回库"）。
+# auto_backfill 保持 false（Book 12-08 要求）；回库走第二步流程，不自动。
 glyph_lib:
   auto_backfill: false
   text_check: report
