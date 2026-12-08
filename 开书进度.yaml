@@ -22,3 +22,6 @@ steps:
   1d: {reference: {status: done}, corpus_pins: {status: done, note: "772/784 页钉位（98.5%）"}}
   1e: {layout: {status: done, file: layout_profile.yaml}, page_kinds: {status: done, note: "pagekinds 无漏；职名/卷题短列页已声明 roster"}, row_layout: {status: done}, checkup: {status: done, file: 经验/实验记录/2026-12-04-开书体检单.md, target_pending_rate: "0.3%（Sheldon 12-04 定）", note: "G1 已过；先行册 01/02/10/25、cv 0.10.35 已定"}}
   1f: {borrow_run: {status: pending}, glyph_review: {status: pending}, book_text_entry: {status: pending}}
+
+# 12-08 第二步进展（WYG）：01 册并格 44:8/36:8/105:6 拆开，页级重跑 #23063，round-check 通过，新包 cv0.10.35-c2-g-e3b0c4-job23063 已标 main（待审 185/20937=0.88%，其中 1 切分 28／2 库缺样本 53／3 形近字组 104）。
+# 下一步：①入人八（rr）聚类定名页——本书无人裁金标，family_flow gold 为空，需从 scan/crops/cluster 起（工具已放 tools/shape_family/，spec families/rr.yaml）；②2c 少见字待审页；③02/10/25 同样处理并格；④整册重跑（待 glyph_near OOM 修复版或继续分段）。

@@ -1,0 +1,8 @@
+# 入人八 刻形字族（后汉书；文渊阁组 rr 组）。字形几乎一样，先聚类定名页让人点簇。
+name: rr
+chars: [入, 人, 八]
+min_train: 30
+pre: 人
+cand_score: 0.5
+sim_model_path: models/glyph_sim_wyg/model.pt
+outsiders: {chars: [大, 太, 天, 夫], per_char: 12, exclude_family: true}
