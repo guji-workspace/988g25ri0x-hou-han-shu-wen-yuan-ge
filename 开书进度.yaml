@@ -32,3 +32,4 @@ steps:
 # 12-09：10 册 157:1/2 手钉（欽定四庫全書 6 格、後漢書卷四十二 7 格）重跑收轮通过，已标 main（待审 292/40210=0.73%）。四册 main 全部是 cv0.10.36+wenyuange@9 整册包。未做：入人八聚类页、2c 少见字待审页、CV4 高质量分不放行开关。统一目标升 cv0.10.40+manager0.7.114，换钉顺手升。
 # 12-09：入人八聚类定名页已出（首批 15 类/180 格，候选 1565 格共 39 类；artifact slug 17e855bc-ec5f-44ae-8cd9-f9dedadc0b41，db 集合 review_pair，读回要 db_list）；材料在 经验/实验记录/入人八/。等用户点簇后：ingest --picks → train → splitval → 登记，再 apply_scan 作用在 pending 格。
 # 12-09：用户同意文渊阁组 quality_hold_cell=0.8（质量分≥0.8 不放行），组配置 wenyuange@12；后汉书已钉 @12＋cv0.10.40（统一目标），下次整册重跑生效（先等入人八登记，免得重跑两遍）。当前 main 包仍是 cv0.10.36+@9 产物。
+# 12-09：入人八 pair_clf（入人/人八/入八，档3）与 family/rr.json 已推后汉书中心库 config/groups/；已通知汉书线同步（整组共享）。下一步：decide-bench 对汉书/后汉书核无新增放错 → 整册重跑四册（cv0.10.40+@12）→ apply_scan 作用在 pending 格，文意两路。
