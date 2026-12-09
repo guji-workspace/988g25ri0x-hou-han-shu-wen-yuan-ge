@@ -1,0 +1,19 @@
+册	格	质量分max	foreign	merge	split	trunc	channel	doubts
+01	01:119:6:12a	0.82	0.0	0.0	0.817	0.756	seal	lane_seal
+02	02:128:2:13	0.86	0.003	0.0	0.856	0.796	rare_ref	
+02	02:99:7:4a	0.81	0.0	0.0	0.808	0.74	witness3	lane_witness3
+10	10:3:2:4	0.81	0.554	0.519	0.814	0.677	coord_fallback	lane_coord_fallback
+10	10:214:5:6	0.88	0.861	0.879	0.009	0.044	coord_fallback	lane_coord_fallback
+10	10:214:5:8	0.99	0.989	0.995	0.067	0.084	match_solo	
+10	10:214:5:9	1.00	0.996	0.998	0.0	0.0	group_flow	
+10	10:214:5:20	0.99	0.263	0.008	0.987	0.979	coord_fallback	lane_coord_fallback
+10	10:37:1:2	0.98	0.982	0.973	0.907	0.909	match_solo	
+10	10:37:1:3	0.99	0.985	0.994	0.0	0.0	coord_fallback	lane_coord_fallback
+25	25:130:4:8b	0.87	0.0	0.0	0.867	0.797	match_ref	
+25	25:85:6:6b	0.85	0.0	0.0	0.848	0.694	match_ref	
+25	25:80:6:6a	0.80	0.0	0.0	0.801	0.722	match_ref	
+25	25:79:5:15a	0.83	0.0	0.0	0.827	0.69	match_ref	
+25	25:79:5:15b	0.90	0.0	0.0	0.897	0.755	match_ref	
+25	25:83:5:21b	0.85	0.0	0.0	0.846	0.784	match_ref	
+25	25:62:7:21	1.00	0.999	0.996	0.707	0.908	coord_fallback	lane_coord_fallback
+25	25:62:7:2b	1.00	0.002	0.0	0.998	0.992	coord_fallback	lane_coord_fallback
