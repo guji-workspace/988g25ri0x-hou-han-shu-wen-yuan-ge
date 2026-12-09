@@ -35,3 +35,4 @@ steps:
 # 12-09：入人八 pair_clf（入人/人八/入八，档3）与 family/rr.json 已推后汉书中心库 config/groups/；已通知汉书线同步（整组共享）。下一步：decide-bench 对汉书/后汉书核无新增放错 → 整册重跑四册（cv0.10.40+@12）→ apply_scan 作用在 pending 格，文意两路。
 # 12-09 ~12:45Z: 25(job23295)、10(job23294) cv0.10.40 包标 main，四册均为 cv0.10.40 新包。待：汉书01线发组配置 v13(cv0.10.48,含 quality_hold_alt)后钉 v13 重跑受影响册。
 # 12-09: 钉 cv0.10.48+wenyuange@14(含 quality_hold_alt、thin_strip_fix、jiazhu_lone_roster、inner_frame_clip_pad；书层无 inner_frame_cross_stop 可删)，四册整册重跑提交任务库。
+# 12-09 14:30Z: cv0.10.48+@14 整册重跑收轮：01(job23352)、02(job23353)、10(job23354)标 main；25(job23355) 放行字变16格全在 25:62:7（备选列 alt_cols 被 quality_hold_alt 弃用后回落主框：太守弘農…第3b半格被塞「太」、末格「一」，疑似错位），暂不标 main，main 仍 job23295；已报总管请 CV2 看。
