@@ -12,7 +12,7 @@ source:
   note: "cv 仓一次性 workflow 下载，sha1 核过；一页拆四个半叶；约 9–13% 页版框检小，用中位框替换（tools/fix_diag.py）"
 reference: {source: "殆知阁 daizhige", file: corpus/hhs_wyg_daizhige.txt, line_is_column: true, reference_trust: null, accuracy: "未测（没跑识别）", decided_by: WYG, on: 2026-12-04}
 pins: {cv: "0.10.40", groups: "wenyuange@12", corpus: 2, base: b38, code: null}
-main_packs: {"01": "cv0.10.36-c2-g-e3b0c4-job23142", "02": "cv0.10.36-c2-g-e3b0c4-job23135", "10": "cv0.10.36-c2-g-e3b0c4-job23195-a2", "25": "cv0.10.36-c2-g-e3b0c4-job23136"}   # 12-08 标 main，未上站未落字
+main_packs: {"01": "cv0.10.36-c2-g-e3b0c4-job23142", "02": "cv0.10.36-c2-g-e3b0c4-job23135", "10": "cv0.10.36-c2-g-e3b0c4-job23294", "25": "cv0.10.36-c2-g-e3b0c4-job23295"}   # 12-08 标 main，未上站未落字
 glyph_borrow: [glyphlib-wyg-v1]
 approvals: {开书: "Sheldon 2026-12-04 全部开书（建仓、db init、页表登记、db push 本书）", G1: "Sheldon 2026-12-07 20:14Z 点放行第二步 2a–2e（含一揽子授权）", 自动接力: "G1 后第二步全自动：正式整册跑→推包→标 main→首批快审页，不再逐项问；标 main 为默认；仍问：算法/阈值新决定、形近字族定名页、删数据/--force/1.0、>30 美元、分类器拦下；首发上站 G2 另问", 提交方式: "书仓文档直接推 main 不开 PR（Sheldon 12-08）", cos_上传: "属一揽子授权（压缩 1600 宽 1-bit WebP），首发时一并做"}
 steps:
@@ -33,3 +33,4 @@ steps:
 # 12-09：入人八聚类定名页已出（首批 15 类/180 格，候选 1565 格共 39 类；artifact slug 17e855bc-ec5f-44ae-8cd9-f9dedadc0b41，db 集合 review_pair，读回要 db_list）；材料在 经验/实验记录/入人八/。等用户点簇后：ingest --picks → train → splitval → 登记，再 apply_scan 作用在 pending 格。
 # 12-09：用户同意文渊阁组 quality_hold_cell=0.8（质量分≥0.8 不放行），组配置 wenyuange@12；后汉书已钉 @12＋cv0.10.40（统一目标），下次整册重跑生效（先等入人八登记，免得重跑两遍）。当前 main 包仍是 cv0.10.36+@9 产物。
 # 12-09：入人八 pair_clf（入人/人八/入八，档3）与 family/rr.json 已推后汉书中心库 config/groups/；已通知汉书线同步（整组共享）。下一步：decide-bench 对汉书/后汉书核无新增放错 → 整册重跑四册（cv0.10.40+@12）→ apply_scan 作用在 pending 格，文意两路。
+# 12-09 ~12:45Z: 25(job23295)、10(job23294) cv0.10.40 包标 main，四册均为 cv0.10.40 新包。待：汉书01线发组配置 v13(cv0.10.48,含 quality_hold_alt)后钉 v13 重跑受影响册。
