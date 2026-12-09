@@ -6,3 +6,4 @@ pre: 人
 cand_score: 0.5
 sim_model_path: models/glyph_sim_wyg/model.pt
 outsiders: {chars: [大, 太, 天, 夫], per_char: 12, exclude_family: true}
+sim_model: fa31c54dadbc

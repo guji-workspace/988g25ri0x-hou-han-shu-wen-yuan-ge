@@ -277,6 +277,7 @@ def stage_train(a, spec):
     C = float(os.environ.get('LR_C', '16')); P = np.zeros((len(y), len(names)))
     for f in range(5):
         tr = fold != f; te = ~tr
+        if not te.any(): continue   # 册数少于 5 折时有空折
         m = LogisticRegression(C=C, max_iter=3000, class_weight='balanced').fit(X[tr], y[tr])
         pp = np.zeros((te.sum(), len(names))); pp[:, m.classes_] = m.predict_proba(te and X[te]) if False else m.predict_proba(X[te]); P[te] = pp
     pred = P.argmax(1); conf = P.max(1); wrong = pred != y
