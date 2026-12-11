@@ -1,0 +1,50 @@
+{
+ "summary": {
+  "columns": 4,
+  "scored": 3,
+  "agree": 3,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 1,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "7:5",
+   "verdict": "unsure",
+   "n_ai": 7,
+   "n_ref": 7,
+   "note": "像标题行（光武帝紀第一下），字距很不均；一字只有一横"
+  },
+  {
+   "key": "39:8",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 120.0,
+   "max_inner_dev": 0.125,
+   "max_outer_dev": 0.225,
+   "verdict": "agree"
+  },
+  {
+   "key": "181:6",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 120.2,
+   "max_inner_dev": 0.251,
+   "max_outer_dev": 0.169,
+   "verdict": "agree"
+  },
+  {
+   "key": "24:2",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 119.4,
+   "max_inner_dev": 0.168,
+   "max_outer_dev": 0.178,
+   "verdict": "agree"
+  }
+ ]
+}

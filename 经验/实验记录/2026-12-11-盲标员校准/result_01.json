@@ -1,0 +1,108 @@
+{
+ "summary": {
+  "columns": 12,
+  "scored": 4,
+  "agree": 4,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 8,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "25:5",
+   "verdict": "unsure",
+   "n_ai": 10,
+   "n_ref": 10,
+   "note": "第5字后(约941)与第6字孝(约1413)之间有约470px空白，界线取中点1176"
+  },
+  {
+   "key": "66:8",
+   "verdict": "unsure",
+   "n_ai": 4,
+   "n_ref": 4,
+   "note": "第2字仮(约536)与第3字杜(约1365)之间有大段空白，界线取中点"
+  },
+  {
+   "key": "51:7",
+   "verdict": "unsure",
+   "n_ai": 4,
+   "n_ref": 4,
+   "note": "第2字車与第3字耕之间有大段空白；首两字(立/車)识别不确定"
+  },
+  {
+   "key": "53:4",
+   "verdict": "unsure",
+   "n_ai": 6,
+   "n_ref": 6,
+   "note": "冠(约700)与通(约1403)之间有大段空白，界线取中点"
+  },
+  {
+   "key": "106:5",
+   "verdict": "unsure",
+   "n_ai": 6,
+   "n_ref": 6,
+   "note": "妻(约698)与周(约1400)之间有大段空白，界线取中点"
+  },
+  {
+   "key": "47:7",
+   "n_ai": 7,
+   "n_ref": 7,
+   "pitch": 123.5,
+   "max_inner_dev": 0.129,
+   "max_outer_dev": 0.026,
+   "verdict": "agree"
+  },
+  {
+   "key": "68:8",
+   "n_ai": 7,
+   "n_ref": 7,
+   "pitch": 120.1,
+   "max_inner_dev": 0.124,
+   "max_outer_dev": 0.024,
+   "verdict": "agree"
+  },
+  {
+   "key": "95:5",
+   "verdict": "unsure",
+   "n_ai": 4,
+   "n_ref": 4,
+   "note": "興(约588)与戴(约1391)之间有大段空白，界线取中点"
+  },
+  {
+   "key": "87:2",
+   "verdict": "unsure",
+   "n_ai": 4,
+   "n_ref": 4,
+   "note": "波(约575)与李(约1387)之间有大段空白，界线取中点"
+  },
+  {
+   "key": "101:6",
+   "verdict": "unsure",
+   "n_ai": 4,
+   "n_ref": 4,
+   "note": "就(约585)与趙(约1394)之间有大段空白，界线取中点"
+  },
+  {
+   "key": "91:3",
+   "n_ai": 7,
+   "n_ref": 7,
+   "pitch": 126.7,
+   "max_inner_dev": 0.114,
+   "max_outer_dev": 0.091,
+   "verdict": "agree"
+  },
+  {
+   "key": "55:5",
+   "n_ai": 4,
+   "n_ref": 4,
+   "pitch": 131.2,
+   "max_inner_dev": 0.159,
+   "max_outer_dev": 0.025,
+   "verdict": "agree"
+  }
+ ]
+}

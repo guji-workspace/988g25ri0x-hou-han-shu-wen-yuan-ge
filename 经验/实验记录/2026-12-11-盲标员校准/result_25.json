@@ -1,0 +1,102 @@
+{
+ "summary": {
+  "columns": 10,
+  "scored": 8,
+  "agree": 8,
+  "cut_diff": 0,
+  "count_diff": 0,
+  "seg_diff": 0,
+  "unsure": 2,
+  "skip": 0,
+  "agree_rate": 1.0,
+  "count_agree_rate": 1.0
+ },
+ "rows": [
+  {
+   "key": "68:7",
+   "verdict": "unsure",
+   "n_ai": 21,
+   "n_ref": 21,
+   "note": "panel-overlap reading inconsistent, ~15px"
+  },
+  {
+   "key": "139:6",
+   "n_ai": 3,
+   "n_ref": 3,
+   "pitch": 121.6,
+   "max_inner_dev": 0.058,
+   "max_outer_dev": 0.058,
+   "verdict": "agree"
+  },
+  {
+   "key": "66:6",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 120.4,
+   "max_inner_dev": 0.139,
+   "max_outer_dev": 0.177,
+   "verdict": "agree"
+  },
+  {
+   "key": "57:7",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 118.2,
+   "max_inner_dev": 0.155,
+   "max_outer_dev": 0.199,
+   "verdict": "agree"
+  },
+  {
+   "key": "16:3",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 118.5,
+   "max_inner_dev": 0.209,
+   "max_outer_dev": 0.345,
+   "verdict": "agree"
+  },
+  {
+   "key": "34:8",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 117.2,
+   "max_inner_dev": 0.089,
+   "max_outer_dev": 0.112,
+   "verdict": "agree"
+  },
+  {
+   "key": "112:5",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 121.7,
+   "max_inner_dev": 0.116,
+   "max_outer_dev": 0.196,
+   "verdict": "agree"
+  },
+  {
+   "key": "42:3",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 119.0,
+   "max_inner_dev": 0.219,
+   "max_outer_dev": 0.075,
+   "verdict": "agree"
+  },
+  {
+   "key": "153:5",
+   "verdict": "unsure",
+   "n_ai": 21,
+   "n_ref": 21,
+   "note": "panel-overlap reading inconsistent, ~15px"
+  },
+  {
+   "key": "107:3",
+   "n_ai": 21,
+   "n_ref": 21,
+   "pitch": 119.9,
+   "max_inner_dev": 0.208,
+   "max_outer_dev": 0.046,
+   "verdict": "agree"
+  }
+ ]
+}
