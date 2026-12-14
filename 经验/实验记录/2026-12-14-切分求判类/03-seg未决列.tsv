@@ -1,0 +1,41 @@
+页	列	处置	症状
+7	3	需钉子	劈字中 11|12 切割量 238px 劈字强 9|10 切割量 716px 格高对整页 列×1.124  本页格高 113px
+7	4	需钉子	劈字中 10|11 切割量 232px 劈字弱 7|8 切割量 251px
+7	5	需钉子	端外墨 上 324 行、下 8 行有墨（格高 93.0） 漏切head[106, 166, 171, 231] 4FOR 5FOR 1JZFLAT 3JZFLAT 4JZFLAT 6JZFLAT 对位串错(pair,page) nNnnnn
+7	6	需钉子	格高对整页 列×1.0 4×0.44 本页格高 113px 格高离群 4×0.4 4FOR 6FOR 7aFOR 7bFOR 8bFOR 9aFOR 10bFOR 3JZFLAT 4JZFLAT 劈字弱 8|9 切割量 348px 劈字弱 9|10 切割量 537px 对位串错(split,run,page) BObnOObbbbbbbbOOObOOOOOOOOOOOOOOOOOO
+7	7	需钉子	格高对整页 列×1.0 14a×0.5 14b×0.54 本页格高 113px 字块过高×1.37 16 字块高 142px 格高 104px 格高离群 14a×0.48 15FOR 16FOR 2bFOR 20JZFLAT 对位串错(pair,page) nnNNNnnnnNNNnNnNNNNNnNNnNNNnNnNnNnn 15A6 16A4 12aA4 13aA4 14aA4 14bA4
+7	8	cv丢笔	劈字强 10|11 切割量 611px 格高对整页 列×1.018 3×1.63 本页格高 113px 字块过高×2.16 2 字块高 119px 格高 55px boundary_ink,seal_region 字块格高离群 格3 高 198＝1.74×中位 114 清界行抹笔 bbox [178, 1249, 199, 1276] 清界行抹笔 bbox [179, 60, 199, 116] 
+8	4	需钉子	字块过高×1.36 9 字块高 128px 格高 94px 9FOR 10FOR 列×1.1证实
+8	5	版式不符	异数：版式有产物无 -；产物有版式无 -1 对位串错(split) OOOOOOOOOOOOOOOOOOObbn 格高对整页 列×1.0 21×0.56 本页格高 120px 12FOR 19FOR 19A9 20A9 21A9
+12	4	需钉子	字块过高×1.36 11 字块高 132px 格高 97px 4FOR 13FOR 14FOR 19FOR
+13	8	需钉子	字块过高×1.43 11 字块高 153px 格高 107px 10FOR 12FOR
+18	2	版式不符	异数：版式有产物无 -；产物有版式无 21 格高对整页 列×1.059 15×0.5 本页格高 119px
+19	4	需钉子	字块过高×1.44 12 字块高 135px 格高 94px 字块过高×1.46 6 字块高 134px 格高 92px 5FOR 6FOR 10FOR 12FOR
+19	5	需钉子	字块过高×1.38 16 字块高 131px 格高 95px 16FOR 21Fend
+47	1	需钉子	劈字强 14|15 切割量 1228px 3FOR 5FOR 6FOR 19FOR 21Fend 劈字弱 2|3 切割量 581px
+55	4	需钉子	字块过高×1.42 7 字块高 136px 格高 96px 6FOR 7FOR
+89	1	cv丢笔	17a字框外丢墨 墨 820px bbox [62, 1880, 86, 1976] 4aLv
+99	6	需钉子	字块过高×1.53 14 字块高 156px 格高 102px 11FOR
+104	1	版式不符	异数：版式有产物无 21；产物有版式无 - 字块过高×1.91 20 字块高 134px 格高 70px boundary_ink 端外墨 上 126 行、下 0 行有墨（格高 119.5） 20×0.59证实
+108	7	需钉子	字块过高×1.63 3 字块高 122px 格高 75px
+113	5	需钉子	字块过高×1.45 10 字块高 120px 格高 83px 3FOR 11FOR 15FOR 16FOR
+114	8	版式不符	异数：版式有产物无 21a,21b；产物有版式无 - 对位串错(pair) OOnnOOOOOOOnOnOOOOONOOOBOOOO 12JZFLAT 3A9 4A9 13bA9
+127	1	版式不符	异数：版式有产物无 6；产物有版式无 - 字块过高×1.44 5 字块高 130px 格高 90px seal_region 端外墨 上 257 行、下 0 行有墨（格高 92.5） 1FOR 3FOR 4FOR 5FOR 1JZFLAT 4JZFLAT 对位串错(pair,page) nnNnn
+127	3	版式不符	异数：版式有产物无 -；产物有版式无 14 格高对整页 列×1.144 15×0.36 本页格高 118px 字块过高×1.44 12 字块高 200px 格高 139px boundary_ink,seal_region 字块过高×1.53 6 字块高 207px 格高 135px boundary_ink,seal_region 字块过高×1.4 3 字块高 181px 格高 129px bo
+127	4	需钉子	格高对整页 列×1.0 2×2.03 本页格高 118px 字块过高×2.12 8 字块高 157px 格高 74px boundary_ink,seal_region 字块过高×1.63 5 字块高 147px 格高 90px seal_region 字块格高离群 格2 高 274＝1.86×中位 147 格高离群 2×1.84 劈字弱 4|5 切割量 428px
+127	6	需钉子	劈字强 9|10 切割量 924px 字块过高×1.35 2 字块高 149px 格高 110px seal_region 3FOR 10aFOR 3JZFLAT 5JZFLAT 6JZFLAT 对位串错(split,run,page) OObObnOOOOOBbbbbbbbbObBOBOOOOOO
+127	7	需钉子	格高对整页 列×0.983 10×0.47 17×1.53 本页格高 118px 格高离群 10×0.47 端外墨 上 178 行、下 0 行有墨（格高 92.5） 1FOR 2FOR 3FOR 4FOR 6FOR 10FOR 11FOR 16FOR 1JZFLAT 7JZFLAT 11JZFLAT
+129	5	需钉子	字块过高×1.35 20 字块高 115px 格高 85px
+133	4	需钉子	字块过高×1.77 2 字块高 129px 格高 73px
+135	6	需钉子	字块过高×1.42 3 字块高 143px 格高 101px 2FOR 3FOR 11FOR
+136	1	需钉子	20JZN
+137	5	需钉子	夹注半格宽 19b×0.69 19ab 差0.31 本册半格宽 97px 19bFOR 19JZN
+141	5	需钉子	字块过高×1.56 16 字块高 126px 格高 81px 16FOR 17FOR
+141	6	需钉子	字块过高×1.59 4 字块高 119px 格高 75px
+164	8	需钉子	字块过高×1.48 7 字块高 138px 格高 93px 6FOR 7FOR
+168	3	需钉子	字块过高×1.37 10 字块高 177px 格高 129px 9FOR
+168	7	需钉子	字块过高×1.58 20 字块高 147px 格高 93px boundary_ink 21Fend
+169	3	需钉子	4FOR 5FOR 21JZN
+170	5	需钉子	字内落缝 12|13 缝 2px，-41px 处有 12px 宽缝（线挪到页 y≈1510／列图 1429） 7FOR 21FOR
+176	8	需钉子	字块过高×1.37 19 字块高 126px 格高 92px 13FOR 20FOR 21Fend 21FOR
+177	7	需钉子	字块过高×1.36 1 字块高 160px 格高 118px 1Fend
