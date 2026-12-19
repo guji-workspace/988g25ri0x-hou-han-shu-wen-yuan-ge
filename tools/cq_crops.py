@@ -17,7 +17,7 @@ for r in rows:
         d = json.load(open(f'{base}/products/{v}/row_segment/p{p:04d}.json'))['cells']
         cache[k] = (im, d)
     im, d = cache[k]; W, H = im.size
-    col = d['columns'][ci - 1]
+    col = next((c for c in d['columns'] if c.get('col') == ci), d['columns'][ci - 1])
     dr = ImageDraw.Draw(im := im.copy())
     tgt = None; xs = []; ys = []
     for c in col['cells']:
@@ -26,6 +26,8 @@ for r in rows:
         is_t = c['slot'] == sl and (c.get('sub') or '') == sub
         dr.polygon(pts, outline=(230, 0, 0) if is_t else ((0, 150, 70) if c.get('sub') else (30, 90, 220)), width=4 if is_t else 2)
         if is_t: tgt = pts
+    if tgt is None:
+        print('找不到格', v, cid); continue
     ty0 = min(b for a, b in tgt); ty1 = max(b for a, b in tgt); h = ty1 - ty0
     x0, x1 = max(0, min(xs) - 30), min(W, max(xs) + 30)
     y0, y1 = max(0, ty0 - 2.5 * h - 40), min(H, ty1 + 2.5 * h + 40)
