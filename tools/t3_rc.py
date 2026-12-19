@@ -13,7 +13,9 @@ for r in rows:
     if len(r) < 3: continue
     if r[1] in (f"rerun-{K}",): rerun[r[0]] = r[2]
     if r[1] == f"roundcheck-{K}" and len(r) >= 5: rc[(r[0], r[4])] = r[2]
+only = [a for a in sys.argv[1:] if not a.startswith("--")]
 for v, j in sorted(rerun.items()):
+    if only and v not in only: continue
     if (v, j) in rc: print(v, j, "已交轮检", rc[(v, j)]); continue
     out = gj("job", "show", j)
     head = next((l for l in out.splitlines() if re.match(r"^\S\s+#\d+ ", l)), "")
