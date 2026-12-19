@@ -20,7 +20,13 @@ for spec in sys.argv[3:]:
         dr.rectangle([a, b, cc, dd], outline='lime' if x in tgt else {'jiazhu_a': 'orange', 'jiazhu_b': 'blue'}.get(x['kind'], 'red'), width=5 if x in tgt else 2)
     bx = [S.cell_box(x, W) for x in cs]
     tb = [S.cell_box(x, W) for x in tgt]
+    if not tb:
+        os.environ['FULL'] = '1'; tb = bx
     h = max(b[3] - b[1] for b in tb) if tb else 150
     ty0 = min(b[1] for b in tb); ty1 = max(b[3] for b in tb)
-    im.crop((int(min(b[0] for b in bx)) - 20, int(max(0, ty0 - 3 * h)), int(max(b[2] for b in bx)) + 20, int(min(im.size[1], ty1 + 3 * h)))).save(f'/tmp/t3v/{vol}_{page}_{col}.png')
+    if os.environ.get('FULL'):
+        ty0 = min(b[1] for b in bx); ty1 = max(b[3] for b in bx); k = 0.0
+    else:
+        k = 3
+    im.crop((int(min(b[0] for b in bx)) - 20, int(max(0, ty0 - k * h)), int(max(b[2] for b in bx)) + 20, int(min(im.size[1], ty1 + k * h)))).save(f'/tmp/t3v/{vol}_{page}_{col}{"_full" if k == 0 else ""}.png')
     print(vol, page, col, 'cells', len(cs), 'target', [(x['kind'], x.get('sub')) for x in tgt])
