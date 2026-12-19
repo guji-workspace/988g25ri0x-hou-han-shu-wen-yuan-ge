@@ -6,7 +6,7 @@ want = set(sys.argv[1:])
 last = {}
 for l in open(f"{WS}/经验/批量单号.tsv", encoding="utf-8"):
     r = l.rstrip("\n").split("\t")
-    if len(r) >= 3 and r[1] == "roundcheck-T3": last[r[0]] = r[2]
+    if len(r) >= 3 and r[1] == "roundcheck-" + __import__("os").environ.get("KIND","T3"): last[r[0]] = r[2]
 for v, j in sorted(last.items()):
     if want and v not in want: continue
     p = subprocess.run(["/home/user/gj.sh", "job", "show", j], capture_output=True, text=True); out = p.stdout
