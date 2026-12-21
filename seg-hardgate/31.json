@@ -1,0 +1,28 @@
+{
+ "book": "31",
+ "method": "detectors",
+ "pack": "cv0.11.29-c6-g-475355-job29286-a3",
+ "cq": {
+  "scanned_cells": 37354,
+  "min": 0.3,
+  "hits_ge_0_5": 60
+ },
+ "detectors": [
+  {
+   "name": "cut_gate_cq",
+   "scanned": 37354,
+   "hits": 60,
+   "handled": 60
+  },
+  {
+   "name": "tail_overrun",
+   "scanned": true,
+   "hits": 0,
+   "handled": 0
+  }
+ ],
+ "open_hits": 0,
+ "look_note": "cut-gate 全册扫描（cellq_v1，--min 0.3，扫于 12-19，对象是当时 main 产物）：≥0.5 的格 60 个，出页一律排除。列首尾截字（汉书02线 tail_overrun 判据，比值≥0.4 列）本册命中 0 列。 扫描格数取自 main 产物 cell_shrink 字块数（扫描日志为空）。",
+ "by": "WYG-后汉书线",
+ "at": "2026-12-21T02:51:39+0000"
+}
