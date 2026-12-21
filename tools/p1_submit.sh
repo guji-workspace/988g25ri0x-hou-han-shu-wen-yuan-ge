@@ -15,8 +15,8 @@ GJ=${GJ:-/tmp/shim/guji}
 export GUJI_WORKSPACE=$WS GUJI_ACTOR=WYG-后汉书 GUJI_JOBS_WHO=WYG GUJI_AUTO_ONLINE_LISTS=0
 Y=/root/.guji-data/main/988g25ri0x/books/$V.yaml
 [ -f $Y ] || { echo "没有 $Y"; exit 2; }
-# period_prior 页级回拉保护（见 tools/p1_juanshou.py）：先取主包，把估值偏离先验的页写进册 yaml page_kinds.juanshou
-if [ -z "$DRY" ] && [ -z "$SKIP_JUANSHOU" ]; then
+# period_prior 对后汉书不开（12-21 20 册试点：先验收窄自相关窗口，考證页周期估错）；p1_juanshou.py 仅在书层开 period_prior 时用：SKIP_JUANSHOU=0
+if [ -z "$DRY" ] && [ "${SKIP_JUANSHOU:-1}" = "0" ]; then
   rm -rf $WS/products/$V; $GJ products pack fetch $V -w . >/dev/null 2>&1
   python3 $WS/tools/p1_juanshou.py $V --write; rm -rf $WS/products/$V
 fi
