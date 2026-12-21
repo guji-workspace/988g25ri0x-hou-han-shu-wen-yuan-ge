@@ -1,7 +1,7 @@
 #!/bin/bash
 # P1 统一整册重放（12-21）：一册一条命令。
 # 用法: tools/p1_submit.sh <册号两位> [--dry]
-#  1) 册 yaml cv_version 改 0.12.1（与整册重放同时改，不单改）并 db sync（组钉 @25 已在书层 book_defaults.yaml）
+#  1) 册 yaml cv_version 改 0.12.3（12-21 21:25Z 规划线口径：新交单用 0.12.3，已跑 0.12.1 的包照落；08/20/31 试点用 0.12.1）（与整册重放同时改，不单改）并 db sync（组钉 @25 已在书层 book_defaults.yaml）
 #  2) 整册重放：--fresh --pages all（从第一步起、不用旧包铺底：main 包是 cv0.11.29，铺底会被拒）
 #  3) 单号记入 经验/批量单号.tsv（kind=rerun-P1）；之后用 KIND=P1 CV=v0.12.1 tools/t3_rc.py <册> 交轮检
 set -e
@@ -15,10 +15,16 @@ GJ=${GJ:-/tmp/shim/guji}
 export GUJI_WORKSPACE=$WS GUJI_ACTOR=WYG-后汉书 GUJI_JOBS_WHO=WYG GUJI_AUTO_ONLINE_LISTS=0
 Y=/root/.guji-data/main/988g25ri0x/books/$V.yaml
 [ -f $Y ] || { echo "没有 $Y"; exit 2; }
-CVV=${CVV:-0.12.1}; CVT=v$CVV
-if ! grep -q "^cv_version: $CVV\$" $Y; then
-  [ -n "$DRY" ] || { sed -i "s/^cv_version: .*/cv_version: $CVV/" $Y; $GJ db sync -w . 2>&1 | grep -E "unpushed|错|✗" | head -3; }
+# period_prior 页级回拉保护（见 tools/p1_juanshou.py）：先取主包，把估值偏离先验的页写进册 yaml page_kinds.juanshou
+if [ -z "$DRY" ] && [ -z "$SKIP_JUANSHOU" ]; then
+  rm -rf $WS/products/$V; $GJ products pack fetch $V -w . >/dev/null 2>&1
+  python3 $WS/tools/p1_juanshou.py $V --write; rm -rf $WS/products/$V
 fi
+CVV=${CVV:-0.12.3}; CVT=v$CVV
+[ -n "$DRY" ] || { grep -q "^cv_version: $CVV\$" $Y || sed -i "s/^cv_version: .*/cv_version: $CVV/" $Y
+  $GJ db sync -w . 2>&1 | tail -3
+  UP=$($GJ db status -w . 2>&1 | python3 -c "import sys,re,json;t=sys.stdin.read();m=re.search(r'\"unpushed\": \\[(.*?)\\]',t,re.S);print(m.group(1).strip() if m else 'unknown')")
+  [ -z "$UP" ] || { echo "❌ db sync 后仍有未推：$UP；中止，不交单"; exit 3; }; }
 OUT=$($GJ job submit --kind rerun --book $V --book-id 988g25ri0x --ws-repo guji-workspace/988g25ri0x-hou-han-shu-wen-yuan-ge --cv $CVT --manager-min 0.8.47 \
   --fresh --pages all --corpus 6 --no-base-check --priority ${PRIO:-3} --why "后汉书 P1 整册重放 $V（wenyuange@25＋cv $CVT）" --note "WYG后汉书线 P1" ${DRY:+--dry-run} 2>&1)
 if [ -n "$DRY" ]; then echo "$OUT" | tail -5; exit 0; fi
