@@ -1,19 +1,17 @@
 #!/usr/bin/env python3
-"""P1：cover_tpl_dp 误切预检（轮检前先跑，省一轮）。
-python3 p1_covercheck.py <新包册目录> <旧main包册目录> [--list]
-列出新包里标 cover_tpl 的列：新末格 y1 比旧包末格 y1 小 >300px（题列被压成小格、尾部墨迹漏切，轮检会报「漏切tail」）。
-输出页号汇总，用来写 page_switches（row_segment cover_tpl_dp:false，册＋页）。"""
-import json, glob, os, sys
-new, old = sys.argv[1], sys.argv[2]
-bad = {}
+"""cover_tpl_dp 列清单（12-22 改判据：旧包不是标准，CV2 看图证实 DP 新切法每字一格、旧切法一格两字）。
+python3 p1_covercheck.py <新包册目录> [<旧main包册目录>]
+列出新包里标 cover_tpl 的列：格数、格高中位、新旧格数；格数应等于题名字数（叠框看图：tools/p1_overlay.py）。
+不再给「误切」结论，只给清单供看图（新包修好／新包回退／两者都错，只有后两种进分子）。"""
+import json, glob, os, statistics, sys
+new = sys.argv[1]; old = sys.argv[2] if len(sys.argv) > 2 else None
 for f in sorted(glob.glob(new + '/row_segment/p*.json')):
-    p = int(os.path.basename(f)[1:5]); g = old + '/row_segment/' + os.path.basename(f)
-    if not os.path.exists(g): continue
-    A = json.load(open(f))['cells']['columns']; B = {c['col']: c for c in json.load(open(g))['cells']['columns']}
-    for c in A:
+    p = int(os.path.basename(f)[1:5])
+    B = {}
+    if old and os.path.exists(old + '/row_segment/' + os.path.basename(f)):
+        B = {c['col']: c for c in json.load(open(old + '/row_segment/' + os.path.basename(f)))['cells']['columns']}
+    for c in json.load(open(f))['cells']['columns']:
         if 'cover_tpl' not in (c.get('flags') or []): continue
+        hs = [x['y1'] - x['y0'] for x in c['cells']]
         o = B.get(c['col'])
-        if not o or not c['cells'] or not o['cells']: continue
-        d = max(x['y1'] for x in o['cells']) - max(x['y1'] for x in c['cells'])
-        if d > 300: bad.setdefault(p, []).append((c['col'], round(d)))
-print('误切页:', sorted(bad)); [print(p, v) for p, v in sorted(bad.items())]
+        print(f"p{p} 列{c['col']} 新格数{len(c['cells'])} 格高中位{statistics.median(hs):.0f}" + (f" 旧格数{len(o['cells'])}" if o else ''))
