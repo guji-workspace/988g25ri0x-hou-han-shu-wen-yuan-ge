@@ -1,0 +1,63 @@
+册	格id	放行字	库首位	候选前3	channel	cov	ctx_margin	组裁决	左文	右文	分档
+31	31:6:2:4a	曰	曰	曰日回	match_ref	0.9962	0.0001	None/None			B
+31	31:8:3:20b	曰	日	日曰回	ref_lib	0.9978	0.3107	None/None			A
+31	31:9:8:15b	曰	曰	曰日回	match_ref	0.9982	0.5873	None/None			B
+31	31:13:2:8	千	千	千干予	match_ref	0.9992	0.0004	keep/None	恨遂結充中諸種二	餘人攻城殺長吏州	B
+31	31:13:4:11	千	千	千干手	match_ref	0.9992	0.0006	keep/None	年秋漊中澧中蠻四	人並為盜賊又零陵	B
+31	31:15:1:6	千	千	千干十	match_ref	0.9994	0.0005	keep/None	蠻詹山等四	餘人反叛拘執縣令	B
+31	31:15:6:13	曰	曰	曰日回	match_ref	0.9977	0.9086	None/None			B
+31	31:16:6:20	千	千	千干手	match_ref	0.9992	0.9334	keep/None	首三千餘級降者二	餘人至靈帝中平三	B
+31	31:22:3:1	千	千	千干午	match_ref	0.9991	0.0001	keep/None	月日南象林蠻夷二	餘人寇掠百姓燔燒	B
+31	31:25:1:3b	曰	曰	曰日目	match_ref	0.9936	0.2773	None/None			B
+31	31:25:4:11	千	千	千干十	match_ref	0.9993	0.1077	keep/None	六也九眞日南相去	里發其吏民猶尚不	B
+31	31:26:7:5a	曰	曰	曰日回	match_ref	0.9991	0.0005	None/None			B
+31	31:26:8:8a	曰	日	日曰目	ref_lib	0.9979	0.0	None/None			A
+31	31:28:1:14	千	千	千干于	match_ref	0.9993	0.8449	keep/None	攻殺縣令衆至四五	人進攻九眞九眞太	B
+31	31:31:6:6	千	千	千干十	match_ref	0.9995	0.2101	keep/None	除其君長歲出賦二	一十六錢三歲一出	B
+31	31:32:1:6a	曰	曰	曰日回	match_ref	0.9966	0.0005	None/None			B
+31	31:40:3:8a	曰	日	日曰回	ref_lib	0.9938	0.1365	None/None			A
+31	31:43:8:17a	曰	曰	曰日目	match_ref	0.9969	0.4763	None/None			B
+31	31:44:2:21a	曰	曰	曰日回	match_ref	0.9909	0.0098	None/None			B
+31	31:47:8:21	千	千	千干十	match_ref	0.9992	0.1421	keep/None	栗等遂率種人戸二		B
+31	31:48:6:16a	曰	日	日曰目	ref_lib	0.9965	0.2666	None/None			A
+31	31:49:4:16	干	干	干千平	match_ref	0.9992	0.0	keep/None	子織作白疊花布蘭	細布華陽國志曰蘭	B
+31	31:49:4:20b	曰	曰	曰日回	match_ref	0.9978	0.0005	None/None			B
+31	31:49:5:21a	曰	曰	曰日回	match_ref	0.9984	0.2348	None/None			B
+31	31:50:1:11a	曰	曰	曰日田	match_ref	0.9991	0.0002	None/None			B
+31	31:50:5:14a	曰	曰	曰日回	match_ref	0.9966	0.09	None/None			B
+31	31:50:6:15a	曰	日	日曰回	ref_lib	0.9946	0.3985	None/None			A
+31	31:51:2:9b	曰	曰	曰日目	match_ref	0.9953	0.1121	None/None			B
+31	31:51:3:4a	曰	日	日曰目	ref_lib	0.994	0.0001	None/None			A
+31	31:52:3:14	千	千	千干十	match_ref	0.9992	0.3745	keep/None	巂益州永昌夷漢九	人討之明年春邪龍	B
+31	31:55:3:18a	曰	日	日曰回	ref_lib	0.9921	0.1648	None/None			A
+31	31:58:1:16	千	千	千干斗	match_ref	0.9991	0.7505	keep/None	首三萬餘級獲生口	五百人資財四千餘	B
+31	31:58:2:2	千	千	千干十	match_ref	0.9994	0.0002	keep/None	口千五百人資財四	餘萬悉以賞軍士封	B
+31	31:58:8:9	曰	日	日曰目	ref_lib	0.9966	0.0002	None/None			A
+31	31:62:1:8	曰	曰	曰日田	match_ref	0.9985	0.0005	None/None			B
+31	31:65:3:10	千	千	千干于	match_ref	0.9994	0.0144	keep/None	史山昱擊破之斬首	四百級餘皆解散靈	B
+31	31:67:1:19a	曰	日	日曰目	ref_lib	0.995	0.1623	None/None			A
+31	31:68:2:9a	曰	曰	曰日目	match_ref	0.996	0.1577	None/None			B
+31	31:71:2:4a	曰	日	日曰田	ref_lib	0.9962	0.2901	None/None			A
+31	31:71:5:10b	曰	日	日曰目	ref_lib	0.9851	0.0186	None/None			A
+31	31:78:6:3a	曰	日	日曰目	ref_lib	0.9959	0.0002	None/None			A
+31	31:80:4:5b	曰	曰	曰日目	match_ref	0.997	0.0761	None/None			B
+31	31:81:6:20b	曰	曰	曰日目	match_ref	0.9984	0.1257	None/None			B
+31	31:81:7:3b	曰	曰	曰日目	match_ref	0.9962	0.0006	None/None			B
+31	31:82:3:16b	曰	曰	曰日目	match_ref	0.9923	0.6631	None/None			B
+31	31:84:6:19	戍	戍	戍戌戊	match_ref	0.9822	0.2221	keep/None	京師齊桓公徵諸侯	周後九年陸渾戎自	B
+31	31:88:5:6a	曰	日	日曰回	ref_lib	0.9966	0.0	None/None			A
+31	31:98:6:10a	曰	曰	曰日目	match_ref	0.9882	0.8866	None/None			B
+31	31:100:1:12	曰	曰	曰日回	match_ref	0.9976	0.0792	None/None			B
+31	31:146:5:3	日	日	日曰目	match_ref	0.9971	0.0003	keep/None	城市傷敗踵係羽書	聞羽書即檄書也魏	B
+31	31:146:6:21a	曰	曰	曰日回	match_ref	0.9854	0.5688	None/None			B
+31	31:150:2:21a	曰	曰	曰日目	match_ref	0.9963	0.0005	None/None			B
+31	31:156:7:21b	曰	曰	曰日目	match_ref	0.9733	0.1993	None/None			B
+31	31:161:1:3a	曰	日	日曰目	ref_lib	0.9944	0.0005	None/None			A
+31	31:162:8:10a	曰	曰	曰日口	match_ref	0.9879	0.861	None/None			B
+31	31:163:2:13a	曰	日	日曰回	ref_lib	0.9961	0.0	None/None			A
+31	31:166:1:8a	曰	曰	曰日目	match_ref	0.9846	0.0001	None/None			B
+31	31:178:8:16a	曰	日	日曰口	ref_lib	0.992	0.0004	None/None			A
+31	31:205:1:8	日	日	日曰目	match_ref	0.9869	0.7602	keep/None	於時月商胡販客	欵於塞下其後甘英	B
+31	31:205:8:1b	曰	曰	曰日目	match_ref	0.9941	0.4597	None/None			B
+31	31:208:6:21a	曰	曰	曰日回	match_ref	0.9951	0.0002	None/None			B
+31	31:209:4:2a	曰	日	日曰目	ref_lib	0.9869	0.0002	None/None			A

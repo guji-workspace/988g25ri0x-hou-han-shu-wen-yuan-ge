@@ -1,0 +1,106 @@
+册	格id	放行字	库首位	候选前3	channel	cov	ctx_margin	组裁决	左文	右文	分档
+01	01:6:6:13	千	千	千干于	match_ref	0.9991	0.7027	keep/None	賜諸貴人各白越三	端雜帛二千匹黄金	B
+01	01:37:5:3	日	曰	曰日目	ref_lib	0.9871	0.0001	keep/None	八五行六日蝕日抱	赤無光日黄珥日中	A
+01	01:37:5:12	日	曰	曰日目	ref_lib	0.9881	0.1705	keep/None	日蝕日抱日赤無光	黄珥日中黒虹貫日	A
+01	01:112:6:19	未	未	未末耒	match_ref	0.9972	0.0006	None/None			B
+01	01:119:7:18a	曰	日	日曰口	ref_lib	0.9962	0.2607	None/None			A
+01	01:120:4:10b	千	千	千干十	match_ref	0.9993	0.2118	keep/None			B
+01	01:121:7:9b	曰	曰	曰日回	match_ref	0.9988	0.0459	None/None			B
+01	01:121:7:15b	曰	曰	曰日回	match_ref	0.9982	0.042	None/None			B
+01	01:121:7:21b	曰	曰	曰日回	match_ref	0.998	0.8359	None/None			B
+01	01:122:7:14a	曰	曰	曰日回	match_ref	0.9977	0.9232	None/None			B
+01	01:122:7:18b	曰	曰	曰日回	match_ref	0.9958	0.4988	None/None			B
+01	01:123:2:20	曰	曰	曰日回	match_ref	0.9954	0.3738	None/None			B
+01	01:123:3:17a	曰	曰	曰日回	match_ref	0.999	0.7754	None/None			B
+01	01:123:7:8b	曰	曰	曰日回	match_ref	0.9983	0.0006	None/None			B
+01	01:125:7:6b	曰	曰	曰日目	match_ref	0.9979	0.0001	None/None			B
+01	01:125:7:7a	曰	曰	曰日目	match_ref	0.9963	0.0004	None/None			B
+01	01:126:7:12b	曰	曰	曰日回	match_ref	0.998	0.0107	None/None			B
+01	01:126:8:19a	千	千	千干十	match_ref	0.9992	0.5555	keep/None			B
+01	01:127:2:12	曰	曰	曰日回	match_ref	0.9971	0.8453	None/None			B
+01	01:127:4:15a	曰	曰	曰日田	match_ref	0.9984	0.1743	None/None			B
+01	01:127:8:11b	曰	日	日曰口	ref_lib	0.9958	0.0353	None/None			A
+01	01:127:8:16a	曰	曰	曰日回	match_ref	0.9966	0.0002	None/None			B
+01	01:128:3:13a	曰	曰	曰日回	match_ref	0.9986	0.0005	None/None			B
+01	01:128:5:9	曰	曰	曰日回	match_ref	0.9987	0.3626	None/None			B
+01	01:129:4:3	千	千	千干十	match_ref	0.9992	0.2445	keep/None	諾時城中唯有八九	人光武乃使成國上	B
+01	01:130:3:6	曰	曰	曰日回	match_ref	0.9989	0.319	None/None			B
+01	01:131:2:8a	曰	曰	曰日回	match_ref	0.9978	0.2373	None/None			B
+01	01:131:3:16b	曰	曰	曰日回	match_ref	0.9976	0.0705	None/None			B
+01	01:131:7:13b	千	千	千干于	match_ref	0.9993	0.0495	keep/None			B
+01	01:132:4:15	千	千	千干予	match_ref	0.9993	0.9117	keep/None	部共乗之斬首數百	級連勝遂前時伯升	B
+01	01:133:1:1b	曰	曰	曰日回	match_ref	0.9984	0.0006	None/None			B
+01	01:133:4:8a	曰	日	日曰田	match_replace	0.9976	0.5032	None/None			A
+01	01:134:6:15b	曰	曰	曰日回	match_ref	0.9989	0.0847	None/None			B
+01	01:134:6:20a	曰	曰	曰日回	match_ref	0.9986	0.5549	None/None			B
+01	01:134:8:21a	曰	曰	曰日回	match_ref	0.9979	0.174	None/None			B
+01	01:135:1:17b	千	千	千干午	match_ref	0.9991	0.8988	keep/None			B
+01	01:135:3:11a	曰	曰	曰日回	match_ref	0.9988	0.3447	None/None			B
+01	01:135:5:20b	曰	曰	曰日回	match_ref	0.9993	0.8731	None/None			B
+01	01:136:5:17b	曰	日	日曰目	ref_lib	0.9917	0.2977	None/None			A
+01	01:136:6:3b	曰	曰	曰日回	match_ref	0.999	0.7697	None/None			B
+01	01:136:8:17a	千	千	千干午	match_ref	0.9992	0.4546	keep/None			B
+01	01:137:4:4b	千	千	千干十	match_ref	0.9992	0.4925	keep/None			B
+01	01:137:8:15a	曰	曰	曰日回	match_ref	0.9984	0.0796	None/None			B
+01	01:138:1:4	曰	曰	曰日回	match_ref	0.9895	0.3828	None/None			B
+01	01:138:2:13b	曰	日	日曰圜	ref_lib	0.9967	0.3972	None/None			A
+01	01:139:4:11	千	千	千干于	match_ref	0.9993	0.3319	keep/None	言邯鄲使者方到二	石以下皆出迎於是	B
+01	01:141:2:2	曰	曰	曰日回	match_ref	0.9934	0.0003	None/None			B
+01	01:141:6:5a	曰	曰	曰日回	match_ref	0.9991	0.0001	None/None			B
+01	01:142:3:7b	曰	曰	曰日回	match_ref	0.999	0.0174	None/None			B
+01	01:142:3:15a	曰	曰	曰日回	match_ref	0.9907	0.8952	None/None			B
+01	01:143:6:9a	曰	曰	曰日回	match_ref	0.9952	0.0003	None/None			B
+01	01:143:6:19b	千	千	千干于	match_ref	0.9992	0.0139	keep/None			B
+01	01:144:4:18	千	千	千干午	match_ref	0.9994	0.8219	keep/None	龻音力全反斬首數	級四月進圍邯鄲連	B
+01	01:144:7:3	曰	曰	曰日回	match_ref	0.9986	0.1747	None/None			B
+01	01:145:1:15a	曰	曰	曰日回	match_ref	0.9974	0.1702	None/None			B
+01	01:145:5:17a	曰	曰	曰日目	match_ref	0.9976	0.4056	None/None			B
+01	01:145:6:20b	曰	曰	曰日回	match_ref	0.9988	0.0003	None/None			B
+01	01:147:4:15b	曰	曰	曰日回	match_ref	0.9958	0.1765	None/None			B
+01	01:148:2:15	曰	日	日曰回	ref_lib	0.997	0.2465	None/None			A
+01	01:149:4:14b	曰	曰	曰日回	match_ref	0.9988	0.0463	None/None			B
+01	01:151:1:12	曰	曰	曰日回	match_ref	0.998	0.5211	None/None			B
+01	01:151:5:1	千	千	千干十	match_ref	0.9993	0.0004	keep/None	東與戰破之斬首三	餘級賊入漁陽乃遣	B
+01	01:152:1:20	曰	曰	曰日回	match_ref	0.9991	0.3898	None/None			B
+01	01:152:6:17	曰	曰	曰日回	match_ref	0.9991	0.3629	None/None			B
+01	01:152:6:7b	曰	曰	曰日回	match_ref	0.9993	0.0126	None/None			B
+01	01:152:7:7	曰	曰	曰日回	match_ref	0.9986	0.7068	None/None			B
+01	01:153:2:14a	曰	曰	曰日回	match_ref	0.9944	0.0005	None/None			B
+01	01:154:4:18b	曰	曰	曰日田	match_ref	0.9961	0.0935	None/None			B
+01	01:154:8:8	曰	曰	曰日回	match_ref	0.9975	0.6675	None/None			B
+01	01:155:2:8	曰	日	日曰回	ref_lib	0.9921	0.0332	None/None			A
+01	01:155:4:11	曰	曰	曰日回	match_ref	0.9984	0.7574	None/None			B
+01	01:156:1:4b	曰	曰	曰日回	match_ref	0.9965	0.8953	None/None			B
+01	01:156:4:9a	曰	日	日曰口	ref_lib	0.9954	0.0005	None/None			A
+01	01:156:6:21a	曰	曰	曰日田	match_ref	0.9918	0.5054	None/None			B
+01	01:156:7:1a	曰	日	日曰目	ref_lib	0.9913	0.0001	None/None			A
+01	01:157:5:11a	曰	曰	曰日回	match_ref	0.9979	0.2087	None/None			B
+01	01:159:8:17	曰	曰	曰日回	match_ref	0.9983	0.8937	None/None			B
+01	01:160:1:18b	日	日	日曰口	match_ref	0.9911	0.7709	keep/None			B
+01	01:160:4:2a	曰	日	日曰回	ref_lib	0.9951	0.0004	None/None			A
+01	01:160:8:6b	曰	曰	曰日回	match_ref	0.995	0.6653	None/None			B
+01	01:161:1:20a	曰	曰	曰日回	match_ref	0.9982	0.8893	None/None			B
+01	01:161:5:5a	曰	曰	曰日回	match_ref	0.9985	0.3385	None/None			B
+01	01:162:3:1	曰	曰	曰日田	match_ref	0.999	0.0004	None/None			B
+01	01:162:8:4a	曰	曰	曰日回	match_ref	0.9961	0.0001	None/None			B
+01	01:162:8:13a	千	千	千干平	match_ref	0.9994	0.0001	keep/None			B
+01	01:163:1:5	曰	曰	曰日回	match_ref	0.9989	0.0154	None/None			B
+01	01:163:1:21a	曰	曰	曰日回	match_ref	0.9976	0.0075	None/None			B
+01	01:163:3:1a	曰	曰	曰日回	match_ref	0.998	0.0005	None/None			B
+01	01:163:5:20a	曰	曰	曰日田	match_ref	0.9967	0.472	None/None			B
+01	01:163:6:17b	曰	曰	曰日田	match_ref	0.9973	0.293	None/None			B
+01	01:163:8:6	曰	曰	曰日回	match_ref	0.9984	0.0005	None/None			B
+01	01:164:2:3a	曰	日	日曰口	ref_lib	0.9899	0.0002	None/None			A
+01	01:164:6:21b	曰	曰	曰日回	match_ref	0.9977	0.1633	None/None			B
+01	01:165:5:5b	曰	曰	曰日回	match_ref	0.9982	0.293	None/None			B
+01	01:168:4:13	曰	曰	曰日田	match_ref	0.9973	0.6352	None/None			B
+01	01:169:8:10a	曰	曰	曰日回	match_ref	0.9983	0.2822	None/None			B
+01	01:170:5:1	曰	曰	曰日回	match_ref	0.9967	0.0002	None/None			B
+01	01:172:5:19b	曰	曰	曰日田	match_ref	0.9963	0.9044	None/None			B
+01	01:172:8:18a	曰	曰	曰日回	match_ref	0.9977	0.8388	None/None			B
+01	01:173:1:14	曰	曰	曰日田	match_ref	0.9982	0.9041	None/None			B
+01	01:175:2:9	曰	曰	曰日回	match_ref	0.9924	0.867	None/None			B
+01	01:175:6:11a	曰	曰	曰日田	match_ref	0.9942	0.8981	None/None			B
+01	01:177:6:11a	曰	曰	曰日回	match_ref	0.9988	0.0936	None/None			B
+01	01:180:1:18	曰	曰	曰日回	match_ref	0.9971	0.8911	None/None			B
+01	01:183:2:6a	曰	曰	曰日回	match_ref	0.9977	0.0004	None/None			B

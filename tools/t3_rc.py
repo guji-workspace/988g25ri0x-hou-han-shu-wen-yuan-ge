@@ -25,7 +25,7 @@ for v, j in sorted(rerun.items()):
     if not m: print(v, j, "成功但没读到结果 pack"); continue
     label = m[-1]
     if dry: print(v, j, "待提轮检", label); continue
-    o = gj("job", "submit", "--kind", "roundcheck", "--book", v, "--book-id", "988g25ri0x", "--cv", os.environ.get("CV", "v0.11.29"), "--manager-min", os.environ.get("MGRMIN", "0.8.24"),
+    o = gj("job", "submit", "--kind", "roundcheck", "--book", v, "--book-id", "988g25ri0x", "--cv", os.environ.get("CV", "v0.11.29"), "--manager-min", os.environ.get("MGRMIN", "0.8.64"),
            "--corpus", "6", "--ws-repo", "guji-workspace/988g25ri0x-hou-han-shu-wen-yuan-ge", "--rc-pack", label, *([] if K.startswith("T1") else ["--rc-body"]), "--priority", "3",
            "--why", f"后汉书 {K} {v} 轮检")
     mm = re.search(r"已排队 #(\d+)", o)

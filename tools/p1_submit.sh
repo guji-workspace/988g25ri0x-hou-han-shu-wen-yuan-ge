@@ -25,7 +25,7 @@ CVV=${CVV:-0.12.3}; CVT=v$CVV
   $GJ db sync -w . 2>&1 | tail -3
   UP=$($GJ db status -w . 2>&1 | python3 -c "import sys,re,json;t=sys.stdin.read();m=re.search(r'\"unpushed\": \\[(.*?)\\]',t,re.S);print(m.group(1).strip() if m else 'unknown')")
   [ -z "$UP" ] || { echo "❌ db sync 后仍有未推：$UP；中止，不交单"; exit 3; }; }
-OUT=$($GJ job submit --kind rerun --book $V --book-id 988g25ri0x --ws-repo guji-workspace/988g25ri0x-hou-han-shu-wen-yuan-ge --cv $CVT --manager-min 0.8.47 \
+OUT=$($GJ job submit --kind rerun --book $V --book-id 988g25ri0x --ws-repo guji-workspace/988g25ri0x-hou-han-shu-wen-yuan-ge --cv $CVT --manager-min ${MGRMIN:-0.8.64} \
   --fresh --pages all --corpus 6 --no-base-check --priority ${PRIO:-3} --why "后汉书 P1 整册重放 $V（wenyuange@25＋cv $CVT）" --note "WYG后汉书线 P1" ${DRY:+--dry-run} 2>&1)
 if [ -n "$DRY" ]; then echo "$OUT" | tail -5; exit 0; fi
 J=$(echo "$OUT" | grep -o "已排队 #[0-9]*" | grep -o "[0-9]*")

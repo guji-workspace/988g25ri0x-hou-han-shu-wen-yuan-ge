@@ -1,0 +1,103 @@
+册	格id	放行字	库首位	候选前3	channel	cov	ctx_margin	组裁决	左文	右文	分档
+20	20:1:3:6	曰	曰	曰日回	match_ref	0.9974	0.1097	None/None			B
+20	20:6:2:14a	曰	曰	曰日目	match_ref	0.9918	0.1017	None/None			B
+20	20:7:8:9a	曰	曰	曰日田	match_ref	0.9889	0.0005	None/None			B
+20	20:7:8:14b	曰	曰	曰日田	match_ref	0.9971	0.2728	None/None			B
+20	20:9:3:19	曰	曰	曰日田	match_ref	0.9961	0.7923	None/None			B
+20	20:9:4:10b	曰	日	日曰田	ref_lib	0.9943	0.0004	None/None			A
+20	20:10:1:10a	曰	曰	曰日回	match_ref	0.9987	0.1027	None/None			B
+20	20:10:1:13b	曰	曰	曰日回	match_ref	0.9988	0.1036	None/None			B
+20	20:15:3:21	曰	曰	曰日目	match_ref	0.9957	0.9181	None/None			B
+20	20:15:6:17b	曰	日	日曰回	ref_lib	0.9975	0.3154	None/None			A
+20	20:15:7:2a	曰	曰	曰日目	match_ref	0.9956	0.0003	None/None			B
+20	20:16:5:9a	曰	曰	曰日田	match_ref	0.9957	0.0681	None/None			B
+20	20:18:2:9a	曰	曰	曰日目	match_ref	0.9896	0.4315	None/None			B
+20	20:20:3:16a	曰	曰	曰日目	match_ref	0.9975	0.0004	None/None			B
+20	20:20:7:9a	曰	曰	曰日回	match_ref	0.9983	0.7335	None/None			B
+20	20:23:2:20a	曰	曰	曰日圖	match_ref	0.9881	0.199	None/None			B
+20	20:24:7:11a	曰	曰	曰日目	match_ref	0.9979	0.0	None/None			B
+20	20:25:4:14b	曰	日	日曰目	ref_lib	0.9939	0.5247	None/None			A
+20	20:26:2:17a	曰	日	日曰回	ref_lib	0.9946	0.0001	None/None			A
+20	20:27:1:5a	曰	日	日曰回	ref_lib	0.9977	0.0	None/None			A
+20	20:27:7:8a	曰	日	日曰田	ref_lib	0.9921	0.3905	None/None			A
+20	20:33:7:9a	曰	曰	曰日目	match_ref	0.9962	0.2084	None/None			B
+20	20:33:8:17	曰	曰	曰日田	match_ref	0.9971	0.1799	None/None			B
+20	20:39:6:11a	曰	日	日曰田	ref_lib	0.9972	0.4037	None/None			A
+20	20:41:4:12b	曰	日	日曰目	ref_lib	0.9964	0.3165	None/None			A
+20	20:42:4:9	日	日	日曰目	match_ref	0.9825	0.0	keep/None	所規求也位極州郡	望徴辟亦無瑕穢纎	B
+20	20:42:7:15a	曰	曰	曰日田	match_ref	0.9937	0.0003	None/None			B
+20	20:46:3:14	曰	曰	曰日田	match_ref	0.9947	0.0901	None/None			B
+20	20:46:3:20	曰	曰	曰日目	match_ref	0.9957	0.2864	None/None			B
+20	20:46:7:14a	曰	日	日曰回	ref_lib	0.9951	0.0004	None/None			A
+20	20:47:1:3a	曰	曰	曰日田	match_ref	0.9979	0.0003	None/None			B
+20	20:48:3:19b	曰	曰	曰日目	match_ref	0.999	0.1984	None/None			B
+20	20:48:4:11b	曰	曰	曰日田	match_ref	0.9986	0.0006	None/None			B
+20	20:48:8:6b	曰	曰	曰日田	match_ref	0.9972	0.1313	None/None			B
+20	20:49:5:18b	曰	日	日曰回	ref_lib	0.9862	0.2189	None/None			A
+20	20:53:2:2a	曰	曰	曰日回	match_ref	0.9967	0.0001	None/None			B
+20	20:53:5:17b	曰	曰	曰日回	match_ref	0.9913	0.1656	None/None			B
+20	20:64:6:19a	曰	日	日曰田	ref_lib	0.9842	0.403	None/None			A
+20	20:64:7:20b	曰	曰	曰日口	match_ref	0.9972	0.1328	None/None			B
+20	20:65:3:11a	曰	曰	曰日目	match_ref	0.9891	0.6438	None/None			B
+20	20:65:3:16a	曰	曰	曰日目	match_ref	0.9936	0.1081	None/None			B
+20	20:67:7:7a	曰	日	日曰口	ref_lib	0.9948	0.0004	None/None			A
+20	20:69:1:14a	曰	日	日曰目	ref_lib	0.9874	0.174	None/None			A
+20	20:71:5:15a	曰	曰	曰日田	match_ref	0.9896	0.0484	None/None			B
+20	20:71:5:20a	曰	曰	曰日目	match_ref	0.985	0.0537	None/None			B
+20	20:75:5:20b	曰	曰	曰日回	match_ref	0.9954	0.9361	None/None			B
+20	20:75:8:17a	曰	曰	曰日田	match_ref	0.9973	0.0529	None/None			B
+20	20:76:1:12a	曰	日	日曰目	match_replace	0.9965	0.0	None/None			A
+20	20:77:6:16a	曰	日	日曰目	ref_lib	0.9929	0.158	None/None			A
+20	20:78:5:9	千	千	千干十	match_ref	0.9992	0.2353	keep/None	動多牛而後致重且	斤功將萬夫而東至	B
+20	20:78:8:2	曰	曰	曰日回	match_ref	0.9934	0.0003	None/None			B
+20	20:78:8:14a	曰	曰	曰日目	match_ref	0.9919	0.1893	None/None			B
+20	20:79:1:6b	曰	曰	曰日目	match_ref	0.985	0.4341	None/None			B
+20	20:81:3:19b	曰	日	日曰回	ref_lib	0.9897	0.0003	None/None			A
+20	20:83:6:4	曰	日	日曰田	ref_lib	0.9862	0.0006	None/None			A
+20	20:83:8:5	日	日	日曰目	match_ref	0.9884	0.1199	keep/None	功之所以能建者以	力也化國之日舒以	B
+20	20:83:8:11	日	曰	曰日目	ref_lib	0.9881	0.1925	keep/None	者以日力也化國之	舒以長故其民閑暇	A
+20	20:84:8:2	日	曰	曰日目	ref_lib	0.9905	0.0003	keep/None	於寛暇貧窮起於無	聖人深知力者民之	A
+20	20:85:2:18b	日	曰	曰日目	ref_lib	0.987	0.146	keep/None			A
+20	20:85:7:17a	曰	曰	曰日田	match_ref	0.9979	0.0361	None/None			B
+20	20:86:1:14	曰	曰	曰日回	match_ref	0.9962	0.0553	None/None			B
+20	20:87:5:7b	曰	曰	曰日田	match_ref	0.999	0.0005	None/None			B
+20	20:90:1:14	曰	曰	曰日田	match_ref	0.9923	0.0002	None/None			B
+20	20:90:1:5b	曰	曰	曰日田	match_ref	0.9904	0.0004	None/None			B
+20	20:91:4:19	曰	日	日曰回	ref_lib	0.994	0.4146	None/None			A
+20	20:92:2:19	曰	曰	曰日四	match_ref	0.9979	0.1253	None/None			B
+20	20:93:4:5a	曰	曰	曰日田	match_ref	0.9951	0.0006	None/None			B
+20	20:93:8:18	曰	曰	曰日回	match_ref	0.9954	0.645	None/None			B
+20	20:94:8:14a	曰	日	日曰回	ref_lib	0.9902	0.7117	None/None			A
+20	20:95:1:4a	曰	曰	曰日田	match_ref	0.9971	0.0108	None/None			B
+20	20:96:3:13b	曰	曰	曰日口	match_ref	0.9969	0.0098	None/None			B
+20	20:99:7:11a	曰	曰	曰日田	match_ref	0.996	0.7597	None/None			B
+20	20:100:1:3b	曰	曰	曰日目	match_ref	0.9987	0.7469	None/None			B
+20	20:103:3:7a	曰	曰	曰日回	match_ref	0.9937	0.9034	None/None			B
+20	20:111:1:2a	曰	日	日曰目	ref_lib	0.9929	0.158	None/None			A
+20	20:111:1:5b	曰	曰	曰日回	match_ref	0.9963	0.6104	None/None			B
+20	20:112:6:10a	曰	曰	曰日田	match_ref	0.9973	0.0932	None/None			B
+20	20:117:7:19	曰	日	日曰回	ref_lib	0.992	0.3686	None/None			A
+20	20:118:4:12a	曰	日	日曰口	ref_lib	0.9904	0.0001	None/None			A
+20	20:118:7:5	曰	曰	曰日回	match_ref	0.9895	0.0003	None/None			B
+20	20:119:3:3a	曰	日	日曰目	ref_lib	0.9955	0.0001	None/None			A
+20	20:121:7:2a	曰	日	日曰回	ref_lib	0.9907	0.0	None/None			A
+20	20:126:3:21a	曰	曰	曰日田	match_ref	0.9975	0.2467	None/None			B
+20	20:126:4:1a	日	曰	曰日闗	ref_lib	0.9803	0.0005	keep/None			A
+20	20:126:6:4b	曰	曰	曰日田	match_ref	0.996	0.0066	None/None			B
+20	20:126:6:20a	曰	曰	曰日目	match_ref	0.9958	0.7215	None/None			B
+20	20:127:4:12b	日	日	日曰目	match_ref	0.9903	0.03	keep/None			B
+20	20:129:6:1b	曰	日	日曰目	ref_lib	0.9828	0.0001	None/None			A
+20	20:129:6:17b	曰	曰	曰日回	match_ref	0.9935	0.0001	None/None			B
+20	20:130:2:17b	曰	曰	曰日目	match_ref	0.988	0.0005	None/None			B
+20	20:135:4:10b	干	干	干千十	match_ref	0.9994	0.0078	keep/None			B
+20	20:140:5:6a	曰	日	日曰目	ref_lib	0.9926	0.0003	None/None			A
+20	20:145:3:18a	曰	日	日曰田	ref_lib	0.9745	0.1214	None/None			A
+20	20:153:5:15a	曰	曰	曰日田	match_ref	0.9894	0.0003	None/None			B
+20	20:160:4:13	曰	曰	曰日田	match_ref	0.999	0.0003	None/None			B
+20	20:165:2:3a	曰	日	日曰田	ref_lib	0.9928	0.0	None/None			A
+20	20:173:6:2	千	千	千干于	match_ref	0.9993	0.0007	keep/None	為羌冦所傷也遂乃	里轉糧逺給武都西	B
+20	20:176:6:4	曰	曰	曰日目	match_ref	0.9938	0.0004	None/None			B
+20	20:177:3:3a	干	干	干千十	match_ref	0.9988	0.0001	keep/None			B
+20	20:180:8:21	千	千	千干十	match_ref	0.9992	0.0002	keep/None	請代其罪者日有數		B
+20	20:194:5:17	干	干	干千于	match_ref	0.9994	0.0009	keep/None	千金不失士心昔段	木踰牆而避文侯之	B
+20	20:194:6:11a	干	干	干千平	match_ref	0.9986	0.0006	keep/None			B
